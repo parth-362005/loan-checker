@@ -2,7 +2,7 @@
 
 A small web page that estimates whether a loan is likely to be approved, and shows why.
 
-**Live page:** (add your Netlify link here)
+**Live page:**https://preeminent-licorice-660890.netlify.app
 
 **This is a demo.** The model is trained on made-up data, so it is not a real loan decision.
 
